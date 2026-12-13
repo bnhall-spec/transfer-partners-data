@@ -1,0 +1,244 @@
+{
+ "name": "awardsecrets-points-transfers",
+ "title": "AwardSecrets points transfer partners and bonuses",
+ "version": "2026-12-13",
+ "homepage": "https://awardsecrets.com/open-data/",
+ "description": "Airline transfer partners of card, bank and hotel points currencies, and the transfer bonuses running today.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "AwardSecrets (MetroSpaces LLC)",
+   "path": "https://awardsecrets.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "transfer partners",
+  "credit card points",
+  "airline miles",
+  "transfer bonus"
+ ],
+ "x_attribution": "Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0",
+ "x_schema_version": 1,
+ "x_content_hash": "d8d884053cc29ca1",
+ "resources": [
+  {
+   "name": "transfers",
+   "path": "transfers.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "from_code",
+      "type": "string",
+      "description": "Our code for the points currency (stable; e.g. AMEX_MR)"
+     },
+     {
+      "name": "from_name",
+      "type": "string",
+      "description": "The points currency"
+     },
+     {
+      "name": "card",
+      "type": "string",
+      "description": "For banks whose cards transfer at different rates: which cards this row is for; else empty"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Where the cards are issued; empty for hotel programmes (worldwide)"
+     },
+     {
+      "name": "to_code",
+      "type": "string",
+      "description": "Our code for the airline programme (stable; e.g. VIRGIN_ATLANTIC)"
+     },
+     {
+      "name": "to_name",
+      "type": "string",
+      "description": "The airline programme"
+     },
+     {
+      "name": "alliance",
+      "type": "string",
+      "description": "The programme's airline alliance (STAR, ONEWORLD, SKYTEAM) or empty"
+     },
+     {
+      "name": "ratio",
+      "type": "string",
+      "description": "Points to miles, reduced (e.g. 1:1, 3:1, 5:2); without any bonus"
+     },
+     {
+      "name": "points_given",
+      "type": "integer",
+      "description": "Ratio as published: points given ..."
+     },
+     {
+      "name": "miles_received",
+      "type": "integer",
+      "description": "... for this many miles"
+     },
+     {
+      "name": "points_for_10000_miles",
+      "type": "integer",
+      "description": "Points needed for 10,000 miles, today (bonus included), rounded up to the transfer steps"
+     },
+     {
+      "name": "points_for_10000_miles_without_bonus",
+      "type": "integer",
+      "description": "The same without today's bonus"
+     },
+     {
+      "name": "transfer_time",
+      "type": "string",
+      "description": "As published (e.g. instant, up to 2 business days); 'not published' if not stated"
+     },
+     {
+      "name": "minimum",
+      "type": "integer",
+      "description": "Smallest transfer, in points; empty if not published"
+     },
+     {
+      "name": "increment",
+      "type": "integer",
+      "description": "Transfers go in steps of this many points; empty if not published"
+     },
+     {
+      "name": "fee",
+      "type": "string",
+      "description": "A fee as the issuer states it; empty if none"
+     },
+     {
+      "name": "cap",
+      "type": "string",
+      "description": "A yearly or monthly limit as the issuer states it; empty if none"
+     },
+     {
+      "name": "bonus_pct",
+      "type": "integer",
+      "description": "Transfer bonus running today, in percent; empty if none"
+     },
+     {
+      "name": "bonus_starts",
+      "type": "date",
+      "description": "First day of the bonus (issuer's time zone)"
+     },
+     {
+      "name": "bonus_ends",
+      "type": "date",
+      "description": "Last day of the bonus (issuer's time zone)"
+     },
+     {
+      "name": "bonus_ends_at",
+      "type": "datetime",
+      "description": "The exact end, UTC, where known"
+     },
+     {
+      "name": "source_type",
+      "type": "string",
+      "description": "primary (the issuer's or programme's own page or email) or secondary (a published list; check before relying on it)"
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Source and terms note for the row, as shown on the page"
+     },
+     {
+      "name": "page_url",
+      "type": "string",
+      "description": "The AwardSecrets page showing this row"
+     }
+    ]
+   }
+  },
+  {
+   "name": "bonuses",
+   "path": "bonuses.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "from_code",
+      "type": "string",
+      "description": "Our code for the points currency"
+     },
+     {
+      "name": "from_name",
+      "type": "string",
+      "description": "The points currency"
+     },
+     {
+      "name": "to_code",
+      "type": "string",
+      "description": "Our code for the airline programme"
+     },
+     {
+      "name": "to_name",
+      "type": "string",
+      "description": "The airline programme"
+     },
+     {
+      "name": "bonus_pct",
+      "type": "integer",
+      "description": "Bonus, in percent"
+     },
+     {
+      "name": "starts",
+      "type": "date",
+      "description": "First day (issuer's time zone); empty if not announced"
+     },
+     {
+      "name": "ends",
+      "type": "date",
+      "description": "Last day (issuer's time zone)"
+     },
+     {
+      "name": "ends_at",
+      "type": "datetime",
+      "description": "The exact end, UTC, where known"
+     },
+     {
+      "name": "points_for_10000_miles",
+      "type": "integer",
+      "description": "Points needed for 10,000 miles with the bonus"
+     },
+     {
+      "name": "points_for_10000_miles_without_bonus",
+      "type": "integer",
+      "description": "Without it"
+     },
+     {
+      "name": "recorded",
+      "type": "date",
+      "description": "The day the bonus entered our data"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "Where it was announced (a web page)"
+     },
+     {
+      "name": "source_note",
+      "type": "string",
+      "description": "Where it was announced, when that is not a public page (e.g. a programme's email to members)"
+     },
+     {
+      "name": "page_url",
+      "type": "string",
+      "description": "The AwardSecrets page showing it"
+     }
+    ]
+   }
+  }
+ ]
+}

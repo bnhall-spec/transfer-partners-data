@@ -1,0 +1,13 @@
+AwardSecrets points transfer partners and bonuses
+Copyright (c) 2026 MetroSpaces LLC (AwardSecrets)
+
+The data files in this directory (transfers.csv, transfers.json, bonuses.csv, bonuses.json, bonuses.rss,
+currencies.json) are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0).
+To view a copy of this licence, visit https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0". Please link to https://awardsecrets.com/transfers/ where you use the data.
+
+The licence covers these files only. Everything else that awardsecrets.com returns (answers, award prices, the API)
+remains under the Terms of Service: https://awardsecrets.com/terms.html
+Airline, bank, card and hotel programme names are trademarks of their owners. The data is provided as is, without
+warranty; check the issuer's terms before transferring points.
