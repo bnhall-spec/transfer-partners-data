@@ -197,6 +197,56 @@
    "partners": 9
   },
   {
+   "code": "PAYREWARDS_AU",
+   "name": "PayRewards (pay.com.au)",
+   "card": "",
+   "page": "PayRewards (pay.com.au)",
+   "country": "Australia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/payrewards-pay-com-au/",
+   "partners": 13
+  },
+  {
+   "code": "ANZ_REWARDS",
+   "name": "ANZ Reward Points",
+   "card": "ANZ Reward Points",
+   "page": "ANZ, NAB and Westpac points",
+   "country": "Australia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/anz-nab-westpac-points/",
+   "partners": 2
+  },
+  {
+   "code": "NAB_REWARDS",
+   "name": "NAB Rewards",
+   "card": "NAB Rewards",
+   "page": "ANZ, NAB and Westpac points",
+   "country": "Australia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/anz-nab-westpac-points/",
+   "partners": 2
+  },
+  {
+   "code": "WESTPAC_ALTITUDE",
+   "name": "Westpac Altitude",
+   "card": "Westpac Altitude",
+   "page": "ANZ, NAB and Westpac points",
+   "country": "Australia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/anz-nab-westpac-points/",
+   "partners": 3
+  },
+  {
+   "code": "AMPLIFY",
+   "name": "Amplify (St.George, Bank of Melbourne, BankSA)",
+   "card": "Amplify (St.George, Bank of Melbourne, BankSA)",
+   "page": "ANZ, NAB and Westpac points",
+   "country": "Australia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/anz-nab-westpac-points/",
+   "partners": 2
+  },
+  {
    "code": "AMEX_SG",
    "name": "Amex Singapore Membership Rewards",
    "card": "",
@@ -255,6 +305,46 @@
    "kind": "card or bank points",
    "page_url": "https://awardsecrets.com/transfers/heymax-max-miles/",
    "partners": 17
+  },
+  {
+   "code": "CITI_SG_TY",
+   "name": "Citi ThankYou (Singapore)",
+   "card": "",
+   "page": "Citi ThankYou (Singapore)",
+   "country": "Singapore",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/citi-thankyou-singapore/",
+   "partners": 10
+  },
+  {
+   "code": "OCBC_90N",
+   "name": "OCBC 90°N Miles",
+   "card": "90°N Card",
+   "page": "OCBC 90°N, VOYAGE and OCBC$",
+   "country": "Singapore",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/ocbc-rewards/",
+   "partners": 5
+  },
+  {
+   "code": "OCBC_VOYAGE",
+   "name": "OCBC VOYAGE Miles",
+   "card": "VOYAGE",
+   "page": "OCBC 90°N, VOYAGE and OCBC$",
+   "country": "Singapore",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/ocbc-rewards/",
+   "partners": 5
+  },
+  {
+   "code": "OCBC_DOLLARS",
+   "name": "OCBC$",
+   "card": "Other cards (OCBC$)",
+   "page": "OCBC 90°N, VOYAGE and OCBC$",
+   "country": "Singapore",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/ocbc-rewards/",
+   "partners": 5
   },
   {
    "code": "AMEX_HK",
@@ -615,6 +705,66 @@
    "kind": "card or bank points",
    "page_url": "https://awardsecrets.com/transfers/cimb-bonus-points/",
    "partners": 12
+  },
+  {
+   "code": "BCA_REWARD",
+   "name": "Reward BCA (IDR)",
+   "card": "Reward BCA",
+   "page": "BCA Reward points",
+   "country": "Indonesia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/bca-reward-points/",
+   "partners": 4
+  },
+  {
+   "code": "BCA_WORLD",
+   "name": "Reward BCA World (IDR)",
+   "card": "BCA World",
+   "page": "BCA Reward points",
+   "country": "Indonesia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/bca-reward-points/",
+   "partners": 3
+  },
+  {
+   "code": "BCA_AMEX",
+   "name": "BCA Amex Platinum Membership Rewards",
+   "card": "BCA American Express Platinum",
+   "page": "BCA Reward points",
+   "country": "Indonesia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/bca-reward-points/",
+   "partners": 3
+  },
+  {
+   "code": "BCA_UNIONPAY",
+   "name": "BCA UnionPay",
+   "card": "BCA UnionPay",
+   "page": "BCA Reward points",
+   "country": "Indonesia",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/bca-reward-points/",
+   "partners": 4
+  },
+  {
+   "code": "HSBC_VN",
+   "name": "HSBC Vietnam Rewards",
+   "card": "",
+   "page": "HSBC Vietnam Rewards",
+   "country": "Vietnam",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/hsbc-vietnam-rewards/",
+   "partners": 15
+  },
+  {
+   "code": "LIVELO",
+   "name": "Livelo",
+   "card": "",
+   "page": "Livelo",
+   "country": "Brazil",
+   "kind": "card or bank points",
+   "page_url": "https://awardsecrets.com/transfers/livelo/",
+   "partners": 5
   }
  ],
  "programmes": [
@@ -700,9 +850,11 @@
     "HSBC_HK_EVERYMILE",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
     "MARRIOTT",
+    "PAYREWARDS_AU",
     "ROVE_MILES",
     "SBI_MILES",
     "WYNDHAM"
@@ -743,6 +895,7 @@
     "CIMB",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "HDFC_DINERS_BLACK",
     "HDFC_INFINIA",
@@ -753,10 +906,14 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
     "MARRIOTT",
     "MAX_MILES",
+    "OCBC_90N",
+    "OCBC_DOLLARS",
+    "OCBC_VOYAGE",
     "ROVE_MILES",
     "WELLS_FARGO"
    ]
@@ -800,6 +957,8 @@
     "AXIS_OLYMPUS",
     "AXIS_OTHER",
     "AXIS_SELECT",
+    "BCA_REWARD",
+    "BCA_UNIONPAY",
     "CIMB",
     "DBS",
     "HDFC_DINERS_BLACK",
@@ -810,6 +969,7 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "MAX_MILES",
     "MAYBANK",
     "MAYBANK_AMEX",
@@ -889,6 +1049,7 @@
     "CIMB",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "DBS_HK",
     "DBS_HK_BLACK",
     "DBS_HK_BLACK_AMEX",
@@ -903,8 +1064,14 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "IHG",
+    "LIVELO",
     "MARRIOTT",
+    "OCBC_90N",
+    "OCBC_DOLLARS",
+    "OCBC_VOYAGE",
+    "PAYREWARDS_AU",
     "RBC_AVION",
     "SBI_MILES",
     "WELLS_FARGO"
@@ -941,6 +1108,7 @@
     "CITI_HK",
     "CITI_HK_REWARDS",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "DBS",
     "DBS_HK_BLACK",
@@ -955,6 +1123,7 @@
     "HSBC_HK_PREMIER",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
     "MARRIOTT",
@@ -964,11 +1133,16 @@
     "MAYBANK_AMEX_PLAT_CHARGE",
     "MAYBANK_PREMIER",
     "MAYBANK_SIGNATURE",
+    "OCBC_90N",
+    "OCBC_DOLLARS",
+    "OCBC_VOYAGE",
+    "PAYREWARDS_AU",
     "RBC_AVION",
     "ROVE_MILES",
     "SBI_MILES",
     "UOB_UNI",
-    "WELLS_FARGO"
+    "WELLS_FARGO",
+    "WESTPAC_ALTITUDE"
    ]
   },
   {
@@ -980,7 +1154,8 @@
     "HSBC_HK_EVERYMILE",
     "HSBC_HK_PREMIER",
     "IHG",
-    "MARRIOTT"
+    "MARRIOTT",
+    "PAYREWARDS_AU"
    ]
   },
   {
@@ -1023,6 +1198,7 @@
     "CIMB",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "HILTON",
     "HSBC_HK_EVERYMILE",
@@ -1030,6 +1206,7 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "MAX_MILES"
    ]
   },
@@ -1052,6 +1229,7 @@
     "HYATT",
     "IHG",
     "MARRIOTT",
+    "PAYREWARDS_AU",
     "SBI_MILES"
    ]
   },
@@ -1097,6 +1275,7 @@
     "CIMB",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "HDFC_DINERS_BLACK",
     "HDFC_INFINIA",
@@ -1107,9 +1286,14 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
+    "LIVELO",
     "MARRIOTT",
+    "OCBC_90N",
+    "OCBC_DOLLARS",
+    "OCBC_VOYAGE",
     "ROVE_MILES"
    ]
   },
@@ -1141,6 +1325,10 @@
    "name": "Garuda Indonesia GarudaMiles",
    "alliance": "SKYTEAM",
    "currencies": [
+    "BCA_AMEX",
+    "BCA_REWARD",
+    "BCA_UNIONPAY",
+    "BCA_WORLD",
     "MAX_MILES"
    ]
   },
@@ -1157,6 +1345,7 @@
     "BILT",
     "CHASE_UR",
     "IHG",
+    "LIVELO",
     "MARRIOTT",
     "WELLS_FARGO"
    ]
@@ -1176,6 +1365,10 @@
     "AXIS_OLYMPUS",
     "AXIS_OTHER",
     "AXIS_SELECT",
+    "BCA_AMEX",
+    "BCA_REWARD",
+    "BCA_UNIONPAY",
+    "BCA_WORLD",
     "BILT",
     "CAPITAL_ONE",
     "CIMB",
@@ -1185,10 +1378,12 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
     "MARRIOTT",
     "MAX_MILES",
+    "PAYREWARDS_AU",
     "ROVE_MILES",
     "SBI_MILES"
    ]
@@ -1275,6 +1470,7 @@
     "CHASE_UR",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "HILTON",
     "HSBC_HK_EVERYMILE",
@@ -1282,9 +1478,11 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
     "MARRIOTT",
+    "PAYREWARDS_AU",
     "ROVE_MILES",
     "SBI_MILES"
    ]
@@ -1314,6 +1512,7 @@
     "CIMB",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "HDFC_DINERS_BLACK",
     "HDFC_INFINIA",
@@ -1324,10 +1523,13 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
+    "LIVELO",
     "MARRIOTT",
     "MAX_MILES",
+    "PAYREWARDS_AU",
     "ROVE_MILES"
    ]
   },
@@ -1367,6 +1569,8 @@
     "AMEX_NL",
     "AMEX_SG",
     "AMEX_UK",
+    "AMPLIFY",
+    "ANZ_REWARDS",
     "AXIS_ATLAS",
     "AXIS_BURGUNDY",
     "AXIS_HORIZON",
@@ -1376,11 +1580,16 @@
     "AXIS_OLYMPUS",
     "AXIS_OTHER",
     "AXIS_SELECT",
+    "BCA_AMEX",
+    "BCA_REWARD",
+    "BCA_UNIONPAY",
+    "BCA_WORLD",
     "CAPITAL_ONE",
     "CHASE_UR",
     "CIMB",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "DBS",
     "DBS_HK",
@@ -1399,6 +1608,7 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
     "MARRIOTT",
@@ -1406,7 +1616,13 @@
     "MAYBANK_AMEX_PLAT_CHARGE",
     "MAYBANK_PREMIER",
     "MAYBANK_SIGNATURE",
+    "NAB_REWARDS",
+    "OCBC_90N",
+    "OCBC_DOLLARS",
+    "OCBC_VOYAGE",
+    "PAYREWARDS_AU",
     "UOB_UNI",
+    "WESTPAC_ALTITUDE",
     "WYNDHAM"
    ]
   },
@@ -1438,6 +1654,7 @@
     "AXIS_SELECT",
     "CITI_HK",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "HDFC_DINERS_BLACK",
     "HDFC_INFINIA",
@@ -1446,10 +1663,12 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
     "MARRIOTT",
     "MAYBANK_AMEX",
+    "PAYREWARDS_AU",
     "ROVE_MILES",
     "SBI_MILES"
    ]
@@ -1473,6 +1692,7 @@
     "CAPITAL_ONE",
     "CIMB",
     "CITI_SG_MILES",
+    "CITI_SG_TY",
     "CITI_TY",
     "HDFC_DINERS_BLACK",
     "HDFC_INFINIA",
@@ -1483,6 +1703,7 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "MARRIOTT",
     "MAX_MILES",
     "ROVE_MILES",
@@ -1515,9 +1736,12 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "HYATT",
     "IHG",
+    "LIVELO",
     "MARRIOTT",
+    "PAYREWARDS_AU",
     "SBI_MILES",
     "WYNDHAM"
    ]
@@ -1553,7 +1777,9 @@
     "HSBC_IN_PLAT",
     "HSBC_MY",
     "HSBC_SG",
+    "HSBC_VN",
     "MAX_MILES",
+    "PAYREWARDS_AU",
     "ROVE_MILES",
     "SBI_MILES"
    ]
@@ -1587,9 +1813,14 @@
    "alliance": "",
    "currencies": [
     "AMEX_AU",
+    "AMPLIFY",
+    "ANZ_REWARDS",
     "HILTON",
     "IHG",
-    "MARRIOTT"
+    "MARRIOTT",
+    "NAB_REWARDS",
+    "PAYREWARDS_AU",
+    "WESTPAC_ALTITUDE"
    ]
   },
   {
