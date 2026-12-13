@@ -25,8 +25,12 @@
   "transfer bonus"
  ],
  "x_attribution": "Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0",
+ "x_mirrors": [
+  "https://github.com/bnhall-spec/transfer-partners-data",
+  "https://www.kaggle.com/datasets/bowmanhall/credit-card-points-transfer-partners-and-bonuses"
+ ],
  "x_schema_version": 1,
- "x_content_hash": "d8d884053cc29ca1",
+ "x_content_hash": "580f47209c65648a",
  "resources": [
   {
    "name": "transfers",

@@ -1,23 +1,3 @@
----
-license: cc-by-4.0
-pretty_name: AwardSecrets points transfer partners and bonuses
-language:
-- en
-tags:
-- travel
-- loyalty-programs
-- credit-card-points
-- airline-miles
-- transfer-partners
-size_categories:
-- n<1K
-configs:
-- config_name: transfers
-  data_files: transfers.csv
-- config_name: bonuses
-  data_files: bonuses.csv
----
-
 # AwardSecrets points transfer partners and bonuses
 
 Which airline loyalty programmes each credit-card, bank and hotel points currency transfers to: the ratio, the points
@@ -26,6 +6,7 @@ comes from. Plus every points-to-miles transfer bonus running today, with its en
 
 Version 2026-12-13. 667 transfer rows from 61 points currencies to 45 airline programmes; 6 bonuses running.
 Live copy, updated when the data changes (checked hourly): https://awardsecrets.com/open-data/
+Also on GitHub (https://github.com/bnhall-spec/transfer-partners-data, updated with it) and Kaggle (https://www.kaggle.com/datasets/bowmanhall/credit-card-points-transfer-partners-and-bonuses, refreshed daily).
 
 ## Files
 
