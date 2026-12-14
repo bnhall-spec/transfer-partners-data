@@ -1,6 +1,6 @@
 {
  "name": "AwardSecrets points transfer partners and bonuses",
- "version": "2026-12-13",
+ "version": "2026-12-14",
  "url": "https://awardsecrets.com/open-data/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0",
@@ -34,7 +34,7 @@
    "country": "United States",
    "kind": "card or bank points",
    "page_url": "https://awardsecrets.com/transfers/citi-thankyou-points/",
-   "partners": 17
+   "partners": 16
   },
   {
    "code": "CAPITAL_ONE",
@@ -44,7 +44,7 @@
    "country": "United States",
    "kind": "card or bank points",
    "page_url": "https://awardsecrets.com/transfers/capital-one-miles/",
-   "partners": 18
+   "partners": 19
   },
   {
    "code": "BILT",
@@ -54,7 +54,7 @@
    "country": "United States",
    "kind": "card or bank points",
    "page_url": "https://awardsecrets.com/transfers/bilt-rewards/",
-   "partners": 17
+   "partners": 19
   },
   {
    "code": "WELLS_FARGO",
@@ -788,7 +788,6 @@
     "AMEX_MR",
     "BILT",
     "CHASE_UR",
-    "CITI_TY",
     "MARRIOTT",
     "WELLS_FARGO"
    ]
@@ -1631,9 +1630,19 @@
    "name": "Southwest Rapid Rewards",
    "alliance": "",
    "currencies": [
+    "BILT",
     "CHASE_UR",
     "HYATT",
     "MARRIOTT"
+   ]
+  },
+  {
+   "code": "TAP_MILES_AND_GO",
+   "name": "TAP Miles&Go",
+   "alliance": "STAR",
+   "currencies": [
+    "BILT",
+    "CAPITAL_ONE"
    ]
   },
   {
