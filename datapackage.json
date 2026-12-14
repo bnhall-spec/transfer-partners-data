@@ -27,10 +27,11 @@
  "x_attribution": "Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0",
  "x_mirrors": [
   "https://github.com/bnhall-spec/transfer-partners-data",
+  "https://huggingface.co/datasets/bnhall/transfer-partners-data",
   "https://www.kaggle.com/datasets/bowmanhall/credit-card-points-transfer-partners-and-bonuses"
  ],
  "x_schema_version": 1,
- "x_content_hash": "df3151efa609c91e",
+ "x_content_hash": "dc256c5be07df706",
  "resources": [
   {
    "name": "transfers",

@@ -6,7 +6,7 @@ comes from. Plus every points-to-miles transfer bonus running today, with its en
 
 Version 2026-12-13. 748 transfer rows from 76 points currencies to 45 airline programmes; 6 bonuses running.
 Live copy, updated when the data changes (checked hourly): https://awardsecrets.com/open-data/
-Also on GitHub (https://github.com/bnhall-spec/transfer-partners-data, updated with it) and Kaggle (https://www.kaggle.com/datasets/bowmanhall/credit-card-points-transfer-partners-and-bonuses, refreshed daily).
+Also on GitHub (https://github.com/bnhall-spec/transfer-partners-data, updated with it), Hugging Face (https://huggingface.co/datasets/bnhall/transfer-partners-data, updated with GitHub) and Kaggle (https://www.kaggle.com/datasets/bowmanhall/credit-card-points-transfer-partners-and-bonuses, refreshed daily).
 
 ## Files
 
