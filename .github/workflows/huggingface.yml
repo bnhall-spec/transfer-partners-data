@@ -1,0 +1,79 @@
+# Copies the open data to Hugging Face each time the hourly publisher pushes a change here (AwardSecrets, 13 Dec 2026).
+# The Hugging Face token lives only in this repo's Actions secret HF_TOKEN (Settings > Secrets and variables > Actions).
+# It goes to the dataset <your Hugging Face username>/transfer-partners-data. Run it by hand: Actions > this workflow >
+# Run workflow.
+name: Copy to Hugging Face
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: huggingface
+  cancel-in-progress: false
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "huggingface_hub>=0.25,<3"
+      - name: Upload the files
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: ${{ vars.HF_REPO }}   # optional (Settings > Secrets and variables > Actions > Variables), e.g. yourname/transfer-partners-data
+        run: |
+          python3 - <<'PY'
+          import os, json, shutil, sys, tempfile
+          from huggingface_hub import HfApi
+          FILES = ["transfers.csv", "transfers.json", "bonuses.csv", "bonuses.json", "bonuses.rss",
+                   "currencies.json", "datapackage.json", "README.md", "LICENSE"]
+          # The dataset card header: GitHub shows it as a table, so the GitHub copy goes without it; Hugging Face needs it
+          # for the licence, the tags and the two tables in its viewer.
+          HEADER = """---
+          license: cc-by-4.0
+          pretty_name: AwardSecrets points transfer partners and bonuses
+          language:
+          - en
+          tags:
+          - travel
+          - loyalty-programs
+          - credit-card-points
+          - airline-miles
+          - transfer-partners
+          size_categories:
+          - n<1K
+          configs:
+          - config_name: transfers
+            data_files: transfers.csv
+          - config_name: bonuses
+            data_files: bonuses.csv
+          ---
+
+          """
+          token = os.environ.get("HF_TOKEN", "")
+          if not token:
+              sys.exit("HF_TOKEN is not set: add it under Settings > Secrets and variables > Actions")
+          missing = [f for f in FILES if not os.path.isfile(f)]
+          if missing:
+              sys.exit(f"missing here: {missing}")
+          version = json.load(open("datapackage.json"))["version"]
+          out = tempfile.mkdtemp()
+          for f in FILES:
+              shutil.copy(f, os.path.join(out, f))
+          card = open("README.md", encoding="utf-8").read()
+          if not card.startswith("---\n"):
+              card = HEADER + card
+          with open(os.path.join(out, "README.md"), "w", encoding="utf-8") as g:
+              g.write(card)
+          api = HfApi(token=token)
+          repo = os.environ.get("HF_REPO") or api.whoami()["name"] + "/transfer-partners-data"
+          info = api.upload_folder(folder_path=out, repo_id=repo, repo_type="dataset",
+                                   commit_message=f"Data version {version}", allow_patterns=FILES)
+          print(f"https://huggingface.co/datasets/{repo}: version {version} ({info})")
+          PY
+          
