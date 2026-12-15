@@ -1,6 +1,6 @@
 {
  "name": "AwardSecrets points transfer partners and bonuses",
- "version": "2026-12-14",
+ "version": "2026-12-15",
  "url": "https://awardsecrets.com/open-data/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0",
@@ -22,22 +22,6 @@
   "page_url"
  ],
  "bonuses": [
-  {
-   "from_code": "CAPITAL_ONE",
-   "from_name": "Capital One Miles",
-   "to_code": "QATAR_PRIVILEGE_CLUB",
-   "to_name": "Qatar Airways Privilege Club (Avios)",
-   "bonus_pct": 15,
-   "starts": "2026-11-15",
-   "ends": "2026-12-14",
-   "ends_at": "2026-12-15T05:00:00Z",
-   "points_for_10000_miles": 9000,
-   "points_for_10000_miles_without_bonus": 10000,
-   "recorded": "2026-11-19",
-   "source_url": "https://awardhack.com/tools/transfer-bonus",
-   "source_note": "",
-   "page_url": "https://awardsecrets.com/transfers/capital-one-miles/"
-  },
   {
    "from_code": "AMEX_MR",
    "from_name": "Amex Membership Rewards (US)",

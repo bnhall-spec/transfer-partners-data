@@ -4,7 +4,7 @@ Which airline loyalty programmes each credit-card, bank and hotel points currenc
 needed for 10,000 miles, transfer time, minimum, steps, fee or cap, the transfer bonus running today, and where each row
 comes from. Plus every points-to-miles transfer bonus running today, with its end date.
 
-Version 2026-12-14. 750 transfer rows from 76 points currencies to 46 airline programmes; 6 bonuses running.
+Version 2026-12-15. 750 transfer rows from 76 points currencies to 46 airline programmes; 5 bonuses running.
 Live copy, updated when the data changes (checked hourly): https://awardsecrets.com/open-data/
 Also on GitHub (https://github.com/bnhall-spec/transfer-partners-data, updated with it), Hugging Face (https://huggingface.co/datasets/bnhall/transfer-partners-data, updated with GitHub) and Kaggle (https://www.kaggle.com/datasets/bowmanhall/credit-card-points-transfer-partners-and-bonuses, refreshed daily).
 
