@@ -7,22 +7,8 @@
   <description>Every points-to-airline-miles transfer bonus running today in the AwardSecrets data: card, bank and hotel points. One item per bonus, when it starts. Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0.</description>
   <language>en</language>
   <copyright>Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0</copyright>
-  <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
   <ttl>60</ttl>
-  <item>
-   <title>+10%: Amex Membership Rewards (US) to Avianca LifeMiles, until 16 Dec 2026</title>
-   <link>https://awardsecrets.com/transfers/amex-membership-rewards/</link>
-   <guid isPermaLink="false">awardsecrets-bonus-AMEX_MR-LIFEMILES-10-2026-11-16</guid>
-   <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-   <description>Transfers from Amex Membership Rewards (US) to Avianca LifeMiles get a 10% bonus from 16 Nov 2026 until 16 Dec 2026 (ends 2026-12-17 05:00:00 UTC). 10,000 miles take 10,000 points with the bonus, 10,000 without. Announced: https://awardhack.com/tools/transfer-bonus. Transfers usually can't be undone: find the award seats first.</description>
-  </item>
-  <item>
-   <title>+20%: World of Hyatt to Air Canada Aeroplan, until 16 Dec 2026</title>
-   <link>https://awardsecrets.com/transfers/world-of-hyatt/</link>
-   <guid isPermaLink="false">awardsecrets-bonus-HYATT-AEROPLAN-20-2026-11-18</guid>
-   <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-   <description>Transfers from World of Hyatt to Air Canada Aeroplan get a 20% bonus from 18 Nov 2026 until 16 Dec 2026 (ends 2026-12-17 05:00:00 UTC). 10,000 miles take 17,500 points with the bonus, 20,000 without. Announced: https://world.hyatt.com/content/gp/en/rewards/air-auto.html. Transfers usually can't be undone: find the award seats first.</description>
-  </item>
   <item>
    <title>+40%: Chase Ultimate Rewards to Virgin Atlantic Flying Club, until 30 Dec 2026</title>
    <link>https://awardsecrets.com/transfers/chase-ultimate-rewards/</link>
