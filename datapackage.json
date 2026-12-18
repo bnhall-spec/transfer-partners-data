@@ -1,7 +1,7 @@
 {
  "name": "awardsecrets-points-transfers",
  "title": "AwardSecrets points transfer partners and bonuses",
- "version": "2026-12-17",
+ "version": "2026-12-18",
  "homepage": "https://awardsecrets.com/open-data/",
  "description": "Airline transfer partners of card, bank and hotel points currencies, and the transfer bonuses running today.",
  "licenses": [
@@ -31,7 +31,7 @@
   "https://www.kaggle.com/datasets/bowmanhall/credit-card-points-transfer-partners-and-bonuses"
  ],
  "x_schema_version": 1,
- "x_content_hash": "31ecfd26ff6343b3",
+ "x_content_hash": "80ca6dd63d756f15",
  "resources": [
   {
    "name": "transfers",

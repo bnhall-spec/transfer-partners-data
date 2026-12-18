@@ -7,8 +7,15 @@
   <description>Every points-to-airline-miles transfer bonus running today in the AwardSecrets data: card, bank and hotel points. One item per bonus, when it starts. Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0.</description>
   <language>en</language>
   <copyright>Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0</copyright>
-  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+   <title>+50%: Rove Miles to Turkish Airlines Miles&amp;Smiles, until 24 Dec 2026</title>
+   <link>https://awardsecrets.com/transfers/rove-miles/</link>
+   <guid isPermaLink="false">awardsecrets-bonus-ROVE_MILES-MILES_AND_SMILES-50-2026-12-17</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <description>Transfers from Rove Miles to Turkish Airlines Miles&amp;Smiles get a 50% bonus from 17 Dec 2026 until 24 Dec 2026 (ends 2026-12-25 05:00:00 UTC). 10,000 miles take 6,667 points with the bonus, 10,000 without. Announced: https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/. Transfers usually can't be undone: find the award seats first.</description>
+  </item>
   <item>
    <title>+40%: Chase Ultimate Rewards to Virgin Atlantic Flying Club, until 30 Dec 2026</title>
    <link>https://awardsecrets.com/transfers/chase-ultimate-rewards/</link>

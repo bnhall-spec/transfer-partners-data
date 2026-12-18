@@ -1,6 +1,6 @@
 {
  "name": "AwardSecrets points transfer partners and bonuses",
- "version": "2026-12-17",
+ "version": "2026-12-18",
  "url": "https://awardsecrets.com/open-data/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Transfer data: AwardSecrets (https://awardsecrets.com/transfers/), CC BY 4.0",
@@ -22,6 +22,22 @@
   "page_url"
  ],
  "bonuses": [
+  {
+   "from_code": "ROVE_MILES",
+   "from_name": "Rove Miles",
+   "to_code": "MILES_AND_SMILES",
+   "to_name": "Turkish Airlines Miles&Smiles",
+   "bonus_pct": 50,
+   "starts": "2026-12-17",
+   "ends": "2026-12-24",
+   "ends_at": "2026-12-25T05:00:00Z",
+   "points_for_10000_miles": 6667,
+   "points_for_10000_miles_without_bonus": 10000,
+   "recorded": "2026-12-18",
+   "source_url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+   "source_note": "",
+   "page_url": "https://awardsecrets.com/transfers/rove-miles/"
+  },
   {
    "from_code": "CHASE_UR",
    "from_name": "Chase Ultimate Rewards",
