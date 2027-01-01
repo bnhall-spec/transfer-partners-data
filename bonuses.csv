@@ -1,4 +1,1 @@
 from_code,from_name,to_code,to_name,bonus_pct,starts,ends,ends_at,points_for_10000_miles,points_for_10000_miles_without_bonus,recorded,source_url,source_note,page_url
-CAPITAL_ONE,Capital One Miles,CONNECTMILES,Copa ConnectMiles,30,2026-11-02,2026-12-31,2027-01-01T05:00:00Z,11000,14000,2026-12-04,https://frequentmiler.com/current-point-transfer-bonuses/,,https://awardsecrets.com/transfers/capital-one-miles/
-ROVE_MILES,Rove Miles,CONNECTMILES,Copa ConnectMiles,40,2026-11-26,2026-12-31,2027-01-01T05:00:00Z,7143,10000,2026-12-04,https://frequentmiler.com/current-point-transfer-bonuses/,,https://awardsecrets.com/transfers/rove-miles/
-ROVE_MILES,Rove Miles,JAL_MILEAGE_BANK,JAL Mileage Bank,50,2026-12-17,2026-12-31,2027-01-01T05:00:00Z,6667,10000,2026-12-27,https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/,,https://awardsecrets.com/transfers/rove-miles/
